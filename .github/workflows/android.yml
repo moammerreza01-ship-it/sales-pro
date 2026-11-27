@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'SALES_PRO_Android.zip'
+      - 'SALES_PRO_Android_FIXED-2.zip'
       - '.github/workflows/android.yml'
 
 jobs:
@@ -28,7 +28,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip SALES_PRO_Android.zip -d source
+        run: unzip SALES_PRO_Android_FIXED-2.zip -d source
 
       - name: Build Android APK
         working-directory: source/SalesProAndroid
